@@ -6,7 +6,7 @@ This folder contains the four files listed in the report's **Appendix: Reproduci
 
 - `model_planning_colab.ipynb` — notebook version of the experiment. It generates the synthetic data, fits the majority-class baseline and logistic regression, evaluates both models, and saves tables and figures.
 - `model_planning_colab.py` — standalone Python script containing the same main experiment.
-- `uncertainty_checks.py` — computes stratified-bootstrap 95% confidence intervals and an exact McNemar test using paired predictions produced by the main script.
+- `uncertainity_checks.py` — computes stratified-bootstrap 95% confidence intervals and an exact McNemar test using paired predictions produced by the main script.
 - `README.md` — these instructions and environment details.
 
 ## Research question
